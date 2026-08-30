@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کوره غرب | پیتزا، برگر و ساندویچ داغ در غرب تهران</title>
+<meta name="description" content="فست‌فود تخصصی غرب تهران: ۶ مدل پیتزای آمریکایی، ۵ مدل برگر، ۸ ساندویچ گرم، سالاد و سیب‌زمینی. ارسال سریع به سعادت‌آباد، شهرک غرب، پونک، جنت‌آباد و صادقیه.">
+<meta name="theme-color" content="#14100E">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="کوره غرب | فست‌فود غرب تهران">
+<meta property="og:description" content="پیتزای آمریکایی با خمیر تازه‌ی روزانه، برگر دست‌ساز و ساندویچ گرم — کمتر از ۴۰ دقیقه دم در شما.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=1200&h=630&fit=crop&q=80">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800;900&display=swap">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=1800&h=1100&fit=crop&crop=entropy&q=80&auto=format">
+<link rel="stylesheet" href="css/styles.css">
+
+<!-- نقشه‌ی ماژول‌ها برای شیدر هیرو (فقط وقتی واقعاً لازم شود دانلود می‌شود) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.185.1/build/three.webgpu.js",
+    "three/webgpu": "https://unpkg.com/three@0.185.1/build/three.webgpu.js",
+    "three/tsl": "https://unpkg.com/three@0.185.1/build/three.tsl.js",
+    "three/examples/jsm/": "https://unpkg.com/three@0.185.1/examples/jsm/"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "کوره غرب",
+  "servesCuisine": ["فست‌فود", "پیتزا آمریکایی", "برگر", "ساندویچ"],
+  "priceRange": "$$",
+  "telephone": "+982144556677",
+  "openingHours": "Mo-Su 12:00-02:00",
+  "address": { "@type": "PostalAddress", "addressLocality": "تهران", "addressRegion": "سعادت‌آباد", "addressCountry": "IR",
+               "streetAddress": "بلوار پاکنژاد، نبش خیابان ۲۴ متری" },
+  "areaServed": ["سعادت‌آباد","شهرک غرب","پونک","جنت‌آباد","صادقیه","مرزداران","ستارخان","اکباتان","آریاشهر","بلوار فردوس","دهکده المپیک","شهران","گیشا","باغ فیض"],
+  "hasMenu": { "@type": "Menu", "hasMenuSection": [
+    {"@type":"MenuSection","name":"پیتزا آمریکایی"},{"@type":"MenuSection","name":"برگر"},
+    {"@type":"MenuSection","name":"ساندویچ گرم"},{"@type":"MenuSection","name":"سالاد"},
+    {"@type":"MenuSection","name":"سیب‌زمینی"}]}
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#menu">پرش به منوی غذا</a>
+
+<!-- ==================== آیکون‌ها ==================== -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.7-4.2 1-6 .5 2.5 2 4.6 4 6 2 1.4 3 3 3 5a6 6 0 1 1-12 0c0-1 .2-1.7.5-2.5Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.7 4.5-7"/></symbol>
+  <symbol id="i-bike" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm-3.5 11.5 3-7.5 2.5 3h3M9 9h3l-1.5 4"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 16-9 5-9-5V8l9-5 9 5v8Z"/><path d="m3.3 7.5 8.7 5 8.7-5M12 22V12.5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .9-5.1 4.8 1.3 7L12 17.8 5.8 21.2l1.3-7L2 9.4l7-.9L12 2Z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-pizza" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 3.7 19.5c5.5 1.7 11.1 1.7 16.6 0L12 3.2Z"/><circle cx="10.1" cy="12.6" r="1.15" fill="currentColor" stroke="none"/><circle cx="14.3" cy="15.6" r="1.15" fill="currentColor" stroke="none"/><circle cx="9.4" cy="17.4" r="1.15" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 10.7a8.6 6 0 0 1 17.2 0Z"/><path d="M4 13.9h16"/><path d="M4.3 17h15.4v.5a3.1 3.1 0 0 1-3.1 3.1H7.4a3.1 3.1 0 0 1-3.1-3.1Z"/></symbol>
+  <symbol id="i-sandwich" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.7 7.1h14.6a2.3 2.3 0 0 1 2.3 2.3v5.2a2.3 2.3 0 0 1-2.3 2.3H4.7a2.3 2.3 0 0 1-2.3-2.3V9.4a2.3 2.3 0 0 1 2.3-2.3Z"/><path d="M2.4 11.3h19.2"/><path d="m6.3 14.6 2.1-2 2.1 2 2.1-2 2.1 2 2.1-2"/></symbol>
+  <symbol id="i-salad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.9 12h18.2a9.1 9.1 0 0 1-18.2 0Z"/><path d="M7.7 12a4.3 4.3 0 0 1 6.1-3.9"/><path d="M13.2 12a3.4 3.4 0 0 1 4.6-3.2"/><circle cx="11.2" cy="9.4" r="1.05" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-fries" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10.3 6.3 4.9"/><path d="M12 9.9V4.2"/><path d="M16.5 10.3l1.2-5.4"/><path d="M5.4 10.3h13.2l-1.3 8.5a2.1 2.1 0 0 1-2.1 1.8H8.8a2.1 2.1 0 0 1-2.1-1.8L5.4 10.3Z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 13.9 9l5.6 1.9-5.6 1.9L12 18.5 10.1 12.8 4.5 10.9 10.1 9 12 3.5Z"/></symbol>
+  <symbol id="i-basket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.6h18l-1.7 10a2.2 2.2 0 0 1-2.2 1.9H6.9a2.2 2.2 0 0 1-2.2-1.9L3 8.6Z"/><path d="m8.2 8.6 2.6-5m4.9 5-2.6-5"/><path d="M9.6 12.6v3.6m4.8-3.6v3.6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.7 4.3 13a4.8 4.8 0 0 1 6.8-6.8l.9.9.9-.9A4.8 4.8 0 0 1 19.7 13L12 20.7Z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.5-7.7c.4-.3-.1-.5-.6-.2l-10.5 6.6-4.5-1.4c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.5.2 1.2 1.4Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6a11 11 0 0 1-4.3-3.9c-.3-.5-.7-1.2-.7-2 0-.7.3-1.1.5-1.4.2-.2.4-.3.6-.3h.4c.2 0 .4 0 .6.4l.7 1.7c.1.2 0 .4-.1.5l-.3.4c-.1.1-.2.3 0 .5.3.5.7 1 1.2 1.4.5.4 1 .7 1.5.9.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.7.8c.2.1.4.2.4.3v.8Z"/></symbol>
+</svg>
+
+<!-- ==================== HEADER ==================== -->
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="کوره غرب — صفحه اصلی">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <span class="logo-txt">
+        <span class="logo-name">کوره غرب</span>
+        <span class="logo-sub">FAST FOOD · TEHRAN</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="ناوبری اصلی">
+      <a href="#cats">دسته‌ها</a>
+      <a href="#best">پرفروش‌ها</a>
+      <a href="#menu">منوی کامل</a>
+      <a href="#areas">محدوده ارسال</a>
+      <a href="#contact">تماس</a>
+    </nav>
+
+    <div class="head-actions">
+      <a class="head-phone" href="tel:+982144556677">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg>
+        <span>۰۲۱-۴۴۵۵۶۶۷۷</span>
+      </a>
+      <button class="cart-btn" id="cartOpen" aria-label="باز کردن سبد خرید">
+        <svg aria-hidden="true"><use href="#i-cart"/></svg>
+        <span class="lbl">سبد خرید</span>
+        <span class="cart-count" id="cartCount" aria-live="polite" aria-atomic="true">۰</span>
+      </button>
+      <button class="burger-btn" id="mnavOpen" aria-label="باز کردن منو">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<main id="top">
+<section class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=1800&h=1100&fit=crop&crop=entropy&q=80&auto=format"
+         alt="پیتزای داغ با پنیر کش‌آمده در حال برداشته شدن" fetchpriority="high" width="1800" height="1100">
+    <canvas id="heroFx" aria-hidden="true"></canvas>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="hero-pill"><b>تازه از کوره</b> خمیر هر روز صبح ورز داده می‌شود</span>
+
+      <h1>گرسنه‌ای؟<br>تا <span>۴۰ دقیقه</span> دیگر<br>داغ دم در توست.</h1>
+
+      <p class="hero-lead">
+        پیتزای آمریکایی با پنیری که تا وسط میز کِش می‌آید، برگر دست‌ساز و ساندویچ گرم —
+        تخصصی برای محله‌های غرب تهران. یک بار سفارش بده، بقیه‌اش با ما.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#menu">
+          <svg aria-hidden="true" style="width:19px;height:19px"><use href="#i-fire"/></svg>
+          الان سفارش می‌دم
+        </a>
+        <a class="btn btn-ghost" href="#best">پرفروش‌ترین‌ها را ببین</a>
+      </div>
+
+      <ul class="hero-trust">
+        <li><svg aria-hidden="true"><use href="#i-clock"/></svg> ارسال زیر ۴۰ دقیقه</li>
+        <li><svg aria-hidden="true"><use href="#i-fire"/></svg> خمیر تازه‌ی روزانه</li>
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg> فقط غرب تهران</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>منو</span>
+    <svg><use href="#i-down"/></svg>
+  </div>
+</section>
+
+<!-- ==================== دسته‌ها ==================== -->
+<section class="cats" id="cats" aria-label="دسته‌بندی غذاها">
+  <div class="wrap">
+    <div class="cats-grid" id="catsGrid"></div>
+  </div>
+</section>
+
+<!-- ==================== پرفروش‌ها ==================== -->
+<section class="sec best on-dark" id="best">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="sec-eyebrow">انتخاب مشتری‌ها</span>
+        <h2 class="sec-title">این‌ها را <em>بیشتر از همه</em> سفارش می‌دهند</h2>
+        <p class="sec-sub">اگر اولین بار است سفارش می‌دهی، از یکی از این‌ها شروع کن. ریسکش صفر است.</p>
+      </div>
+      <div class="rail-nav">
+        <button id="railPrev" aria-label="قبلی"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+        <button id="railNext" aria-label="بعدی"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="bestRail"></div>
+  </div>
+</section>
+
+<!-- ==================== منوی کامل ==================== -->
+<section class="sec menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-eyebrow">منوی کامل</span>
+      <h2 class="sec-title">۲۴ دلیل برای اینکه <em>امشب آشپزی نکنی</em></h2>
+      <p class="sec-sub">همه‌ی غذاها با مواد اولیه‌ی روز تهیه می‌شوند. روی هر دسته بزن تا فیلتر شود.</p>
+    </div>
+  </div>
+
+  <div class="tabs-bar">
+    <div class="wrap">
+      <div class="tabs" id="tabs" role="tablist" aria-label="فیلتر دسته‌بندی"></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- ==================== محدوده ارسال ==================== -->
+<section class="sec areas on-dark" id="areas">
+  <div class="wrap areas-in">
+    <div>
+      <span class="sec-eyebrow">محدوده ارسال</span>
+      <h2 class="sec-title">ما فقط <em>غرب تهران</em> را بلدیم — ولی خیلی خوب بلدیم</h2>
+      <p class="sec-sub">
+        به‌جای اینکه کل شهر را بگیریم و غذا سرد برسد، فقط روی محله‌های غرب تمرکز کرده‌ایم.
+        نتیجه؟ پیتزایی که هنوز بخار می‌دهد.
+      </p>
+      <div class="areas-note" id="areaNote"></div>
+    </div>
+    <ul class="chips" id="areaChips"></ul>
+  </div>
+</section>
+
+<!-- ==================== چرا ما ==================== -->
+<section class="sec" aria-labelledby="whyTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-eyebrow">چرا کوره غرب</span>
+      <h2 class="sec-title" id="whyTitle">سه چیز که <em>سرش شوخی نداریم</em></h2>
+    </div>
+    <div class="why-grid">
+      <article class="why-card">
+        <div class="why-ico"><svg aria-hidden="true"><use href="#i-leaf"/></svg></div>
+        <h3>مواد اولیه‌ی روز</h3>
+        <p>گوشت چرخ‌کرده هر روز صبح، سبزیجات از میدان و پنیر موزارلای تازه. هیچ‌چیز از دیروز نمی‌ماند — چون اصلاً نمی‌ماند.</p>
+      </article>
+      <article class="why-card">
+        <div class="why-ico"><svg aria-hidden="true"><use href="#i-bike"/></svg></div>
+        <h3>سرعت واقعی، نه تبلیغاتی</h3>
+        <p>میانگین واقعی ما ۳۴ دقیقه است. چون فقط غرب تهران را پوشش می‌دهیم، پیک‌مان در ترافیک شرق شهر گیر نمی‌کند.</p>
+      </article>
+      <article class="why-card">
+        <div class="why-ico"><svg aria-hidden="true"><use href="#i-box"/></svg></div>
+        <h3>بسته‌بندی گرم‌نگه‌دار</h3>
+        <p>جعبه‌های دولایه با تهویه‌ی مخصوص تا خمیر عرق نکند و سیب‌زمینی وارفته به دستت نرسد. جزئیات، همه‌چیز است.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== نظرات ==================== -->
+<section class="sec says" aria-labelledby="sayTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-eyebrow">حرف مشتری‌ها</span>
+      <h2 class="sec-title" id="sayTitle">اینجا <em>کسی تعارف ندارد</em></h2>
+    </div>
+    <div class="says-grid">
+      <article class="say">
+        <div class="stars" aria-label="۵ از ۵"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <p>«پپرونی‌شان واقعاً همان چیزی است که در عکس می‌بینی. من که دیگر جای دیگری سفارش نمی‌دهم. ۲۹ دقیقه رسید، هنوز داغ داغ بود.»</p>
+        <footer><span class="say-av">ن</span><span><span class="say-name">نگار م.</span><br><span class="say-area">سعادت‌آباد</span></span></footer>
+      </article>
+      <article class="say">
+        <div class="stars" aria-label="۵ از ۵"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <p>«دوبل اسموش برگر را با سیب‌زمینی ویژه گرفتم و فکر کنم اشتباه بزرگی کردم، چون حالا هر جمعه همین را می‌خواهم. کیفیت ثابت است.»</p>
+        <footer><span class="say-av">ا</span><span><span class="say-name">امیرحسین ک.</span><br><span class="say-area">شهرک غرب</span></span></footer>
+      </article>
+      <article class="say">
+        <div class="stars" aria-label="۵ از ۵"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <p>«برای جلسه‌ی کاری ۱۲ پرس سفارش دادیم، همه سر ساعت و درست رسید. بسته‌بندی‌شان هم مرتب بود که واقعاً کم پیدا می‌شود.»</p>
+        <footer><span class="say-av">س</span><span><span class="say-name">سمیرا ط.</span><br><span class="say-area">پونک</span></span></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA ==================== -->
+<section class="cta">
+  <div class="wrap">
+    <h2>هنوز داری فکر می‌کنی؟ غذا که سرد می‌شود…</h2>
+    <p>خمیرها آماده‌اند، کوره داغ است و پیک‌ها منتظر. فقط کافی است انتخاب کنی.</p>
+    <div class="btn-row">
+      <a class="btn btn-white" href="#menu">رفتن به منو</a>
+      <a class="btn btn-ghost" href="tel:+982144556677">
+        <svg aria-hidden="true" style="width:18px;height:18px"><use href="#i-phone"/></svg>
+        سفارش تلفنی
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="logo">
+          <img src="assets/logo.svg" alt="" width="44" height="44">
+          <span class="logo-txt">
+            <span class="logo-name">کوره غرب</span>
+            <span class="logo-sub">FAST FOOD · TEHRAN</span>
+          </span>
+        </div>
+        <p class="f-about">
+          یک آشپزخانه‌ی کوچک در سعادت‌آباد که تصمیم گرفت به‌جای پوشش کل تهران،
+          فقط غذای غرب شهر را عالی درست کند. از سال ۱۳۹۸ تا امروز، همان تصمیم را نگه داشته‌ایم.
+        </p>
+        <div class="f-social">
+          <a href="#" aria-label="اینستاگرام"><svg aria-hidden="true"><use href="#i-insta"/></svg></a>
+          <a href="#" aria-label="تلگرام"><svg aria-hidden="true"><use href="#i-tg"/></svg></a>
+          <a href="#" aria-label="واتساپ"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+
+      <div class="f-col">
+        <h4>منو</h4>
+        <ul>
+          <li><a href="#menu" data-jump="pizza">پیتزا آمریکایی</a></li>
+          <li><a href="#menu" data-jump="burger">برگر</a></li>
+          <li><a href="#menu" data-jump="sandwich">ساندویچ گرم</a></li>
+          <li><a href="#menu" data-jump="salad">سالاد</a></li>
+          <li><a href="#menu" data-jump="fries">سیب‌زمینی</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="#best">پرفروش‌ترین‌ها</a></li>
+          <li><a href="#areas">محدوده ارسال</a></li>
+          <li><a href="#" id="footCart">سبد خرید من</a></li>
+          <li><a href="tel:+982144556677">سفارش تلفنی</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4>تماس با ما</h4>
+        <ul class="f-info">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>تهران، سعادت‌آباد، بلوار پاکنژاد، نبش خیابان ۲۴ متری</span></li>
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+982144556677">۰۲۱-۴۴۵۵۶۶۷۷</a></li>
+          <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span>همه‌ روزه ۱۲:۰۰ تا ۰۲:۰۰ بامداد</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="f-areas"><b>محله‌های تحت پوشش:</b> <span id="footAreas"></span></p>
+
+    <div class="f-bar">
+      <span>© ۱۴۰۵ کوره غرب — همه حقوق محفوظ است.</span>
+      <span>ساخته‌شده با <svg class="heart" aria-label="عشق" role="img"><use href="#i-heart"/></svg> و کلی پنیر موزارلا در غرب تهران</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== منوی موبایل ==================== -->
+<nav class="mnav" id="mnav" aria-label="منوی موبایل" aria-hidden="true">
+  <div class="mnav-head">
+    <span class="logo-name">منو</span>
+    <button class="icon-btn" id="mnavClose" aria-label="بستن منو"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <a href="#cats">دسته‌ها</a>
+  <a href="#best">پرفروش‌ها</a>
+  <a href="#menu">منوی کامل</a>
+  <a href="#areas">محدوده ارسال</a>
+  <a href="#contact">تماس</a>
+  <a class="btn btn-primary" href="tel:+982144556677">
+    <svg aria-hidden="true" style="width:18px;height:18px"><use href="#i-phone"/></svg>
+    ۰۲۱-۴۴۵۵۶۶۷۷
+  </a>
+</nav>
+
+<!-- ==================== سبد خرید ==================== -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <div class="drawer-head">
+    <svg aria-hidden="true" style="width:22px;height:22px"><use href="#i-cart"/></svg>
+    <h3 id="drawerTitle">سبد خرید <span class="n" id="drawerN"></span></h3>
+    <button class="icon-btn" id="cartClose" aria-label="بستن سبد"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot" hidden></div>
+</aside>
+
+<!-- ==================== مودال ثبت سفارش ==================== -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-box" id="modalBox">
+    <div class="modal-head">
+      <svg aria-hidden="true" style="width:21px;height:21px"><use href="#i-bike"/></svg>
+      <h3 id="modalTitle">نهایی‌سازی سفارش</h3>
+      <button class="icon-btn" id="modalClose" aria-label="بستن"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ==================== توست ==================== -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg aria-hidden="true"><use href="#i-check"/></svg>
+  <span id="toastMsg"></span>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/cursor.js" defer></script>
+<script src="js/scroll-fx.js" defer></script>
+<script src="js/pizza-bg.js" defer></script>
+</body>
+</html>
